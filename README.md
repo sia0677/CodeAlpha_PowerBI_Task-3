@@ -1,4 +1,5 @@
 Real Estate Market Trends Dashboard
+
 An interactive Power BI dashboard designed to explore real estate market dynamics and support property investment and development decisions.
 Project Overview
 The dashboard brings together key market indicators in one report, helping users examine property prices, rental yields, market demand and supply, economic conditions, and geographic hotspots.
